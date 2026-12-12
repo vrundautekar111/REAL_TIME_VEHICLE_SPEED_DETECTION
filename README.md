@@ -4,6 +4,10 @@
 An advanced computer vision project for highway traffic surveillance,
 vehicle detection, multi-object tracking and speed estimation.
 
+Real-Time Vehicle Speed Detection and Traffic Monitoring System is an AI-powered computer vision application developed using Python, YOLOv8, OpenCV, and Streamlit. It detects and tracks vehicles from uploaded traffic videos or live camera feeds, estimates vehicle speeds, counts vehicles, and identifies potential speed-limit violations.
+
+The system uses deep learning-based object detection and object tracking to monitor traffic movements and generate useful traffic analytics through an interactive dashboard.
+
 ## Features
 
 - Real-time highway vehicle detection
