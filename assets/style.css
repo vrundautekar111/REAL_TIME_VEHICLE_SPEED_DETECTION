@@ -1,0 +1,548 @@
+
+/* =========================================
+   SMART VEHICLE SPEED TRACKING SYSTEM
+   COMPLETE UPDATED CSS
+========================================= */
+
+/* =========================================
+   1. GLOBAL THEME
+========================================= */
+
+.stApp {
+    background: #071321 !important;
+    color: #eaf2ff !important;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+[data-testid="stHeader"] {
+    background: #071321 !important;
+}
+
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"] {
+    background: #071321 !important;
+}
+
+/* =========================================
+   2. SIDEBAR
+========================================= */
+
+[data-testid="stSidebar"] {
+    background: #091827 !important;
+    border-right: 1px solid #263b50 !important;
+}
+
+[data-testid="stSidebar"] * {
+    color: #eaf2ff;
+}
+
+[data-testid="stSidebar"] label {
+    color: #eaf2ff !important;
+}
+
+/* =========================================
+   3. MAIN BANNER
+========================================= */
+
+.main-banner {
+    background: linear-gradient(
+        110deg,
+        #071321,
+        #102d49,
+        #071321
+    );
+
+    border: 1px solid #244565;
+    border-radius: 13px;
+    padding: 24px 12px;
+    text-align: center;
+    margin-bottom: 25px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,.3);
+}
+
+.banner-title {
+    font-size: 30px;
+    font-weight: 900;
+    color: #f3f7ff !important;
+    letter-spacing: 1px;
+}
+
+.banner-subtitle {
+    font-size: 19px;
+    font-weight: 800;
+    color: #ffc83d !important;
+    margin-top: 5px;
+}
+
+/* =========================================
+   4. SECTION HEADINGS
+========================================= */
+
+.section-heading {
+    color: #eaf2ff !important;
+    font-size: 14px;
+    font-weight: 850;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #263c52;
+    padding-bottom: 10px;
+    margin-bottom: 13px;
+}
+
+/* =========================================
+   5. METRIC CARDS
+========================================= */
+
+.metric-card {
+    background: linear-gradient(
+        135deg,
+        #10243a,
+        #0c1a2a
+    );
+
+    border: 1px solid #263e57;
+    border-radius: 9px;
+    padding: 12px;
+    margin-bottom: 9px;
+    min-height: 94px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,.18);
+}
+
+.metric-icon {
+    font-size: 18px;
+    margin-bottom: 3px;
+}
+
+.metric-label {
+    color: #a8bad0 !important;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.metric-value {
+    font-size: 23px;
+    font-weight: 900;
+    margin-top: 3px;
+}
+
+.blue {
+    color: #36a9ff !important;
+}
+
+.green {
+    color: #20df89 !important;
+}
+
+.yellow {
+    color: #ffd044 !important;
+}
+
+.red {
+    color: #ff5361 !important;
+}
+
+.purple {
+    color: #b28aff !important;
+}
+
+/* =========================================
+   6. LIVE INDICATOR
+========================================= */
+
+.live-indicator {
+    text-align: right;
+    color: #ff5966 !important;
+    font-size: 12px;
+    font-weight: 900;
+    padding: 12px;
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   7. BUTTONS
+========================================= */
+
+.stButton > button {
+    background: linear-gradient(
+        90deg,
+        #0879c9,
+        #149ff0
+    ) !important;
+
+    color: #ffffff !important;
+    border: 1px solid #218fd0 !important;
+    border-radius: 8px !important;
+    font-weight: 800 !important;
+    min-height: 42px;
+}
+
+.stButton > button p,
+.stButton > button span {
+    color: #ffffff !important;
+}
+
+.stButton > button:hover {
+    background: #20a5f5 !important;
+    color: #ffffff !important;
+    border-color: #50baff !important;
+}
+
+/* =========================================
+   8. VIDEO PLAYER
+========================================= */
+
+[data-testid="stImage"] img {
+    border-radius: 8px;
+    border: 1px solid #34506c;
+    width: 100%;
+}
+
+/* =========================================
+   9. FILE UPLOADER - GENERAL
+========================================= */
+
+[data-testid="stFileUploader"] {
+    background: #10243a !important;
+    border: 1px dashed #47749b !important;
+    border-radius: 9px !important;
+    padding: 10px;
+}
+
+[data-testid="stFileUploader"] > div {
+    color: #eaf2ff !important;
+}
+
+/* =========================================
+   10. SIDEBAR VIDEO UPLOADER
+========================================= */
+
+/* Outer upload container */
+
+[data-testid="stSidebar"] [data-testid="stFileUploader"] {
+    background: #10243a !important;
+    border: 1px dashed #47749b !important;
+    border-radius: 9px !important;
+    padding: 10px !important;
+}
+
+/* Inner dropzone white background */
+
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] {
+    background: #f0f4fa !important;
+    border: 1px dashed #8ba4bf !important;
+    border-radius: 9px !important;
+}
+
+/* All text inside dropzone */
+
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] * {
+    color: #172b40 !important;
+    -webkit-text-fill-color: #172b40 !important;
+    opacity: 1 !important;
+}
+
+/* Upload instructions */
+
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzoneInstructions"],
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzoneInstructions"] * {
+    color: #172b40 !important;
+    font-weight: 600 !important;
+}
+
+/* Browse files button */
+
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] button {
+    background: #ffffff !important;
+    color: #10243a !important;
+    border: 1px solid #aabbd0 !important;
+    border-radius: 7px !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] button * {
+    color: #10243a !important;
+    -webkit-text-fill-color: #10243a !important;
+}
+
+/* Upload icon */
+
+[data-testid="stSidebar"] [data-testid="stFileUploaderDropzone"] svg {
+    color: #172b40 !important;
+    fill: #172b40 !important;
+}
+
+/* Uploaded file preview */
+
+[data-testid="stSidebar"] [data-testid="stFileUploaderFile"] {
+    background: #e5edf7 !important;
+    border: 1px solid #c4d3e3 !important;
+    border-radius: 7px !important;
+}
+
+/* Uploaded filename and details */
+
+[data-testid="stSidebar"] [data-testid="stFileUploaderFile"] *,
+[data-testid="stSidebar"] [data-testid="stFileUploaderFileName"] {
+    color: #172b40 !important;
+    -webkit-text-fill-color: #172b40 !important;
+    opacity: 1 !important;
+    font-weight: 700 !important;
+}
+
+/* =========================================
+   11. SIDEBAR SELECT INPUT DROPDOWN
+========================================= */
+
+/* Dropdown background */
+
+[data-testid="stSidebar"] [data-baseweb="select"] {
+    background: #f0f4fa !important;
+    border-radius: 7px !important;
+}
+
+/* Dropdown selected text */
+
+[data-testid="stSidebar"] [data-baseweb="select"] div,
+[data-testid="stSidebar"] [data-baseweb="select"] span {
+    color: #172b40 !important;
+    -webkit-text-fill-color: #172b40 !important;
+    opacity: 1 !important;
+    font-weight: 600 !important;
+}
+
+/* Dropdown input */
+
+[data-testid="stSidebar"] [data-baseweb="select"] input {
+    color: #172b40 !important;
+    -webkit-text-fill-color: #172b40 !important;
+}
+
+/* Dropdown arrow */
+
+[data-testid="stSidebar"] [data-baseweb="select"] svg {
+    color: #172b40 !important;
+    fill: #172b40 !important;
+}
+
+/* Dropdown menu */
+
+[data-baseweb="popover"] {
+    background: #f0f4fa !important;
+}
+
+[data-baseweb="popover"] * {
+    color: #172b40 !important;
+}
+
+[role="listbox"] {
+    background: #f0f4fa !important;
+}
+
+[role="option"] {
+    color: #172b40 !important;
+}
+
+/* =========================================
+   12. ALERT CARDS
+========================================= */
+
+.alert-card {
+    background: #251d2b !important;
+    border-left: 4px solid #ff4b5d;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 9px;
+    font-size: 11px;
+    color: #f4f5ff !important;
+}
+
+.alert-card span {
+    display: block;
+    color: #ff5664 !important;
+    font-size: 18px;
+    font-weight: 900;
+    margin-top: 5px;
+}
+
+.alert-card small {
+    color: #a8b7c9 !important;
+}
+
+/* =========================================
+   13. INFORMATION BOXES
+========================================= */
+
+[data-testid="stAlert"] {
+    opacity: 1 !important;
+}
+
+[data-testid="stAlert"] p,
+[data-testid="stAlert"] span,
+[data-testid="stAlert"] div,
+[data-testid="stAlert"] strong {
+    color: #172b40 !important;
+    -webkit-text-fill-color: #172b40 !important;
+    opacity: 1 !important;
+    font-weight: 600 !important;
+}
+
+[data-testid="stAlert"][kind="info"] {
+    background: #eaf3ff !important;
+}
+
+[data-testid="stAlert"][kind="success"] {
+    background: #e9f9ef !important;
+}
+
+[data-testid="stAlert"][kind="warning"] {
+    background: #fff5dc !important;
+}
+
+[data-testid="stAlert"][kind="error"] {
+    background: #ffe9e9 !important;
+}
+
+/* =========================================
+   14. DOWNLOAD BUTTONS
+========================================= */
+
+[data-testid="stDownloadButton"] button {
+    background: #f0f4fa !important;
+    color: #10243a !important;
+    border: 1px solid #d1deeb !important;
+    border-radius: 8px !important;
+    font-weight: 800 !important;
+}
+
+[data-testid="stDownloadButton"] button p,
+[data-testid="stDownloadButton"] button span,
+[data-testid="stDownloadButton"] button div {
+    color: #10243a !important;
+    -webkit-text-fill-color: #10243a !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stDownloadButton"] button:hover {
+    background: #dcecff !important;
+    border-color: #168cff !important;
+}
+
+/* =========================================
+   15. INPUT BOXES
+========================================= */
+
+.stTextInput input,
+.stNumberInput input {
+    background: #f0f4fa !important;
+    color: #172b40 !important;
+    -webkit-text-fill-color: #172b40 !important;
+    border: 1px solid #c9d7e6 !important;
+    border-radius: 7px !important;
+}
+
+.stTextInput input::placeholder,
+.stNumberInput input::placeholder {
+    color: #64778d !important;
+    -webkit-text-fill-color: #64778d !important;
+    opacity: 1 !important;
+}
+
+/* =========================================
+   16. SLIDER
+========================================= */
+
+.stSlider label {
+    color: #eaf2ff !important;
+}
+
+.stSlider [data-testid="stTickBar"] {
+    background: #34506c !important;
+}
+
+/* =========================================
+   17. TABLES
+========================================= */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #29435d;
+    border-radius: 8px;
+}
+
+/* =========================================
+   18. STREAMLIT METRICS
+========================================= */
+
+[data-testid="stMetric"] {
+    background: #10243a !important;
+    border: 1px solid #29435d;
+    padding: 13px;
+    border-radius: 8px;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #a8bad0 !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #20df89 !important;
+}
+
+[data-testid="stMetricDelta"] {
+    color: #20df89 !important;
+}
+
+/* =========================================
+   19. PLOTLY GRAPHS
+========================================= */
+
+.js-plotly-plot {
+    border-radius: 9px;
+    overflow: hidden;
+}
+
+/* =========================================
+   20. GENERAL TEXT
+========================================= */
+
+h1, h2, h3, h4 {
+    color: #edf5ff !important;
+}
+
+p, label {
+    color: #d4e1f0;
+}
+
+.stCaption {
+    color: #a2b6cb !important;
+}
+
+/* =========================================
+   21. DIVIDERS
+========================================= */
+
+hr {
+    border-color: #29415a !important;
+}
+
+/* =========================================
+   22. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+
+    .banner-title {
+        font-size: 20px;
+    }
+
+    .banner-subtitle {
+        font-size: 14px;
+    }
+
+    .metric-value {
+        font-size: 19px;
+    }
+
+    .section-heading {
+        font-size: 12px;
+    }
+}
