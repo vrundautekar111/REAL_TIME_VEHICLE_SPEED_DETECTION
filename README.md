@@ -63,3 +63,6 @@ known road-plane distance and correct crossing direction.
 
 This is an educational computer vision prototype.
 It is not a certified traffic enforcement system.
+
+## Deployed Website
+https://real-time-vehicle-speed-detection-1.onrender.com
