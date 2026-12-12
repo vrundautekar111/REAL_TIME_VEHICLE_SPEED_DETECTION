@@ -31,42 +31,8 @@ vehicle detection, multi-object tracking and speed estimation.
 - Plotly
 - Pandas
 
-## Project Structure
 
-```text
-REAL_TIME_VEHICLE_SPEED_DETECTION/
-├── app/
-├── src/
-├── config/
-├── data/
-├── models/
-├── reports/
-├── assets/
-├── requirements.txt
-├── main.py
-└── README.md
-```
 
-## Installation
-
-Create an environment using Python 3.11 or 3.12:
-
-```powershell
-py -3.11 -m venv .venv
-```
-
-Activate:
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-Install dependencies:
-
-```powershell
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
 
 ## Download model
 
