@@ -8,7 +8,7 @@ Real-Time Vehicle Speed Detection and Traffic Monitoring System is an AI-powered
 
 The system uses deep learning-based object detection and object tracking to monitor traffic movements and generate useful traffic analytics through an interactive dashboard.
 
-## Features  
+## Features    
 
 - Real-time highway vehicle detection
 - YOLOv8 object detection
